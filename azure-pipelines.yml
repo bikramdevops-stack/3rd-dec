@@ -15,10 +15,10 @@ stages:
         - task: Npm@1
           inputs:
             command: 'custom'
-            workingDir: '$(Build.SourcesDirectory)'
+            workingDir: 'C:\Users\singh\Downloads\vsts-agent-win-x64-5.282.0\_work\1\s\nextops-dashboard-main'
             customCommand: 'run build'
         - task: PublishBuildArtifacts@1
           inputs:
-            PathtoPublish: '$(Build.SourcesDirectory)/dist'
+            PathtoPublish: 'C:\Users\singh\Downloads\vsts-agent-win-x64-5.282.0\_work\1\s\nextops-dashboard-main/dist'
             ArtifactName: 'nextops'
             publishLocation: 'Container'
